@@ -31,7 +31,7 @@ export default function ContactSection() {
           onHoverEnd={() => setHovered(null)}
           className="bg-[#111] p-5 rounded-xl cursor-pointer"
           onClick={() =>
-            window.open("https://instagram.com/k_j.maxwell_t", "_blank")
+            window.open("https://instagram.com/k_j.maxwell_t  ", "_blank")
           }
         >
           <Instagram className="w-8 h-8 md:w-10 md:h-10 text-white" />
@@ -134,7 +134,7 @@ export default function ContactSection() {
           <polyline points="16 16 20 12 16 8" />
         </svg>
         <span className="text-white text-lg font-sans group-hover:underline">
-          Let's collaborate
+          Let&apos;s collaborate
         </span>
       </div>
     </section>
